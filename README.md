@@ -1,8 +1,8 @@
-## *Great GitHub Repos through the Ages* (Paper Title)
+## *Reintroduction strategy development and evaluation for a threatened grassland passerine using decision analysis* 
 
-#### Ann K Postdoc and Sarah J Converse (Paper Authors)
+#### Hannah A. Sipe, ..., and Sarah J Converse (Paper Authors)
 
-##### Please contact the first author for questions about the code or data: (add Name and email)
+##### Please contact the first author for questions about the code or data: (HA Sipe: sipeh369@gmail.com)
 ##### Secondary contact: Sarah Converse (sconver@usgs.gov)
 
 _______________________________________________________________________________________
@@ -48,3 +48,4 @@ Warlick AJ, DS Johnson, TS Gelatt, and SJ Converse. 2022. Environmental drivers 
 ### How to Use this Repository 
 
 (Provide some guidance here to users, is there an order in which they should run things, for example?)  
+
