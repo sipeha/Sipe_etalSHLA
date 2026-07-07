@@ -2,3 +2,7 @@
 .Rhistory
 .RData
 .Ruserdata
+data/Simulation/AbbyOutputsandData/out-IPMocc-Oct2024-chain3.RDS
+data/Simulation/AbbyOutputsandData/out-IPMocc-Oct2024-chain2.RDS
+data/Simulation/AbbyOutputsandData/out-IPMocc-Oct2024-chain1.RDS
+data/Simulation/AbbyOutputsandData/out_withburnin_thinned.RData
