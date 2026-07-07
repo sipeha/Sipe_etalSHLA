@@ -1,0 +1,196 @@
+"","sites","strats","maxIND","ABPalt","ADYalt","INDalt","ABPnum","ADYnum","INDnum"
+"1","Mima Mounds","ABPonly",100,"Alternative 7",NA,NA,7,0,0
+"2","Glacial Heritage","ABPonly",100,"Alternative 7",NA,NA,7,0,0
+"3","Scatter Creek","ABPonly",100,"Alternative 7",NA,NA,7,0,0
+"4","Violet Prairie","ABPonly",100,"Alternative 7",NA,NA,7,0,0
+"5","West Rocky","ABPonly",100,"Alternative 7",NA,NA,7,0,0
+"6","Mima Mounds","ADYonly",100,NA,"Alternative 2",NA,0,7,0
+"7","Glacial Heritage","ADYonly",100,NA,"Alternative 2",NA,0,7,0
+"8","Scatter Creek","ADYonly",100,NA,"Alternative 2",NA,0,7,0
+"9","Violet Prairie","ADYonly",100,NA,"Alternative 2",NA,0,7,0
+"10","West Rocky","ADYonly",100,NA,"Alternative 2",NA,0,7,0
+"11","Mima Mounds","INDonly",100,NA,NA,"Alternative 8",0,0,10
+"12","Glacial Heritage","INDonly",100,NA,NA,"Alternative 8",0,0,10
+"13","Scatter Creek","INDonly",100,NA,NA,"Alternative 8",0,0,10
+"14","Violet Prairie","INDonly",100,NA,NA,"Alternative 8",0,0,10
+"15","West Rocky","INDonly",100,NA,NA,"Alternative 8",0,0,10
+"16","Mima Mounds","ABP+IND",100,"Alternative 7",NA,"Alternative 8",7,0,10
+"17","Glacial Heritage","ABP+IND",100,"Alternative 7",NA,"Alternative 8",7,0,10
+"18","Scatter Creek","ABP+IND",100,"Alternative 7",NA,"Alternative 8",7,0,10
+"19","Violet Prairie","ABP+IND",100,"Alternative 7",NA,"Alternative 8",7,0,10
+"20","West Rocky","ABP+IND",100,"Alternative 7",NA,"Alternative 8",7,0,10
+"21","Mima Mounds","ABP+ADY",100,"Alternative 7","Alternative 2",NA,7,7,0
+"22","Glacial Heritage","ABP+ADY",100,"Alternative 7","Alternative 2",NA,7,7,0
+"23","Scatter Creek","ABP+ADY",100,"Alternative 7","Alternative 2",NA,7,7,0
+"24","Violet Prairie","ABP+ADY",100,"Alternative 7","Alternative 2",NA,7,7,0
+"25","West Rocky","ABP+ADY",100,"Alternative 7","Alternative 2",NA,7,7,0
+"26","Mima Mounds","ADY+IND",100,NA,"Alternative 2","Alternative 8",0,7,10
+"27","Glacial Heritage","ADY+IND",100,NA,"Alternative 2","Alternative 8",0,7,10
+"28","Scatter Creek","ADY+IND",100,NA,"Alternative 2","Alternative 8",0,7,10
+"29","Violet Prairie","ADY+IND",100,NA,"Alternative 2","Alternative 8",0,7,10
+"30","West Rocky","ADY+IND",100,NA,"Alternative 2","Alternative 8",0,7,10
+"31","Mima Mounds","ABP+ADY+IND",100,"Alternative 7","Alternative 2","Alternative 8",3,4,5
+"32","Glacial Heritage","ABP+ADY+IND",100,"Alternative 7","Alternative 2","Alternative 8",3,4,5
+"33","Scatter Creek","ABP+ADY+IND",100,"Alternative 7","Alternative 2","Alternative 8",3,4,5
+"34","Violet Prairie","ABP+ADY+IND",100,"Alternative 7","Alternative 2","Alternative 8",3,4,5
+"35","West Rocky","ABP+ADY+IND",100,"Alternative 7","Alternative 2","Alternative 8",3,4,5
+"36","Mima Mounds","ABPonly",150,"Alternative 7",NA,NA,7,0,0
+"37","Glacial Heritage","ABPonly",150,"Alternative 7",NA,NA,7,0,0
+"38","Scatter Creek","ABPonly",150,"Alternative 7",NA,NA,7,0,0
+"39","Violet Prairie","ABPonly",150,"Alternative 7",NA,NA,7,0,0
+"40","West Rocky","ABPonly",150,"Alternative 7",NA,NA,7,0,0
+"41","Mima Mounds","ADYonly",150,NA,"Alternative 2",NA,0,7,0
+"42","Glacial Heritage","ADYonly",150,NA,"Alternative 2",NA,0,7,0
+"43","Scatter Creek","ADYonly",150,NA,"Alternative 2",NA,0,7,0
+"44","Violet Prairie","ADYonly",150,NA,"Alternative 2",NA,0,7,0
+"45","West Rocky","ADYonly",150,NA,"Alternative 2",NA,0,7,0
+"46","Mima Mounds","INDonly",150,NA,NA,"Alternative 8",0,0,10
+"47","Glacial Heritage","INDonly",150,NA,NA,"Alternative 8",0,0,10
+"48","Scatter Creek","INDonly",150,NA,NA,"Alternative 8",0,0,10
+"49","Violet Prairie","INDonly",150,NA,NA,"Alternative 8",0,0,10
+"50","West Rocky","INDonly",150,NA,NA,"Alternative 8",0,0,10
+"51","Mima Mounds","ABP+IND",150,"Alternative 7",NA,"Alternative 8",7,0,10
+"52","Glacial Heritage","ABP+IND",150,"Alternative 7",NA,"Alternative 8",7,0,10
+"53","Scatter Creek","ABP+IND",150,"Alternative 7",NA,"Alternative 8",7,0,10
+"54","Violet Prairie","ABP+IND",150,"Alternative 7",NA,"Alternative 8",7,0,10
+"55","West Rocky","ABP+IND",150,"Alternative 7",NA,"Alternative 8",7,0,10
+"56","Mima Mounds","ABP+ADY",150,"Alternative 7","Alternative 2",NA,7,7,0
+"57","Glacial Heritage","ABP+ADY",150,"Alternative 7","Alternative 2",NA,7,7,0
+"58","Scatter Creek","ABP+ADY",150,"Alternative 7","Alternative 2",NA,7,7,0
+"59","Violet Prairie","ABP+ADY",150,"Alternative 7","Alternative 2",NA,7,7,0
+"60","West Rocky","ABP+ADY",150,"Alternative 7","Alternative 2",NA,7,7,0
+"61","Mima Mounds","ADY+IND",150,NA,"Alternative 2","Alternative 8",0,7,10
+"62","Glacial Heritage","ADY+IND",150,NA,"Alternative 2","Alternative 8",0,7,10
+"63","Scatter Creek","ADY+IND",150,NA,"Alternative 2","Alternative 8",0,7,10
+"64","Violet Prairie","ADY+IND",150,NA,"Alternative 2","Alternative 8",0,7,10
+"65","West Rocky","ADY+IND",150,NA,"Alternative 2","Alternative 8",0,7,10
+"66","Mima Mounds","ABP+ADY+IND",150,"Alternative 7","Alternative 2","Alternative 8",3,4,5
+"67","Glacial Heritage","ABP+ADY+IND",150,"Alternative 7","Alternative 2","Alternative 8",3,4,5
+"68","Scatter Creek","ABP+ADY+IND",150,"Alternative 7","Alternative 2","Alternative 8",3,4,5
+"69","Violet Prairie","ABP+ADY+IND",150,"Alternative 7","Alternative 2","Alternative 8",3,4,5
+"70","West Rocky","ABP+ADY+IND",150,"Alternative 7","Alternative 2","Alternative 8",3,4,5
+"76","Mima Mounds","ADYonly",100,NA,"Alternative 3",NA,0,7,0
+"77","Glacial Heritage","ADYonly",100,NA,"Alternative 3",NA,0,7,0
+"78","Scatter Creek","ADYonly",100,NA,"Alternative 3",NA,0,7,0
+"79","Violet Prairie","ADYonly",100,NA,"Alternative 3",NA,0,7,0
+"80","West Rocky","ADYonly",100,NA,"Alternative 3",NA,0,7,0
+"91","Mima Mounds","ABP+ADY",100,"Alternative 7","Alternative 3",NA,7,7,0
+"92","Glacial Heritage","ABP+ADY",100,"Alternative 7","Alternative 3",NA,7,7,0
+"93","Scatter Creek","ABP+ADY",100,"Alternative 7","Alternative 3",NA,7,7,0
+"94","Violet Prairie","ABP+ADY",100,"Alternative 7","Alternative 3",NA,7,7,0
+"95","West Rocky","ABP+ADY",100,"Alternative 7","Alternative 3",NA,7,7,0
+"96","Mima Mounds","ADY+IND",100,NA,"Alternative 3","Alternative 8",0,7,10
+"97","Glacial Heritage","ADY+IND",100,NA,"Alternative 3","Alternative 8",0,7,10
+"98","Scatter Creek","ADY+IND",100,NA,"Alternative 3","Alternative 8",0,7,10
+"99","Violet Prairie","ADY+IND",100,NA,"Alternative 3","Alternative 8",0,7,10
+"100","West Rocky","ADY+IND",100,NA,"Alternative 3","Alternative 8",0,7,10
+"101","Mima Mounds","ABP+ADY+IND",100,"Alternative 7","Alternative 3","Alternative 8",3,4,5
+"102","Glacial Heritage","ABP+ADY+IND",100,"Alternative 7","Alternative 3","Alternative 8",3,4,5
+"103","Scatter Creek","ABP+ADY+IND",100,"Alternative 7","Alternative 3","Alternative 8",3,4,5
+"104","Violet Prairie","ABP+ADY+IND",100,"Alternative 7","Alternative 3","Alternative 8",3,4,5
+"105","West Rocky","ABP+ADY+IND",100,"Alternative 7","Alternative 3","Alternative 8",3,4,5
+"111","Mima Mounds","ADYonly",150,NA,"Alternative 3",NA,0,7,0
+"112","Glacial Heritage","ADYonly",150,NA,"Alternative 3",NA,0,7,0
+"113","Scatter Creek","ADYonly",150,NA,"Alternative 3",NA,0,7,0
+"114","Violet Prairie","ADYonly",150,NA,"Alternative 3",NA,0,7,0
+"115","West Rocky","ADYonly",150,NA,"Alternative 3",NA,0,7,0
+"126","Mima Mounds","ABP+ADY",150,"Alternative 7","Alternative 3",NA,7,7,0
+"127","Glacial Heritage","ABP+ADY",150,"Alternative 7","Alternative 3",NA,7,7,0
+"128","Scatter Creek","ABP+ADY",150,"Alternative 7","Alternative 3",NA,7,7,0
+"129","Violet Prairie","ABP+ADY",150,"Alternative 7","Alternative 3",NA,7,7,0
+"130","West Rocky","ABP+ADY",150,"Alternative 7","Alternative 3",NA,7,7,0
+"131","Mima Mounds","ADY+IND",150,NA,"Alternative 3","Alternative 8",0,7,10
+"132","Glacial Heritage","ADY+IND",150,NA,"Alternative 3","Alternative 8",0,7,10
+"133","Scatter Creek","ADY+IND",150,NA,"Alternative 3","Alternative 8",0,7,10
+"134","Violet Prairie","ADY+IND",150,NA,"Alternative 3","Alternative 8",0,7,10
+"135","West Rocky","ADY+IND",150,NA,"Alternative 3","Alternative 8",0,7,10
+"136","Mima Mounds","ABP+ADY+IND",150,"Alternative 7","Alternative 3","Alternative 8",3,4,5
+"137","Glacial Heritage","ABP+ADY+IND",150,"Alternative 7","Alternative 3","Alternative 8",3,4,5
+"138","Scatter Creek","ABP+ADY+IND",150,"Alternative 7","Alternative 3","Alternative 8",3,4,5
+"139","Violet Prairie","ABP+ADY+IND",150,"Alternative 7","Alternative 3","Alternative 8",3,4,5
+"140","West Rocky","ABP+ADY+IND",150,"Alternative 7","Alternative 3","Alternative 8",3,4,5
+"151","Mima Mounds","INDonly",100,NA,NA,"Alternative 9",0,0,10
+"152","Glacial Heritage","INDonly",100,NA,NA,"Alternative 9",0,0,10
+"153","Scatter Creek","INDonly",100,NA,NA,"Alternative 9",0,0,10
+"154","Violet Prairie","INDonly",100,NA,NA,"Alternative 9",0,0,10
+"155","West Rocky","INDonly",100,NA,NA,"Alternative 9",0,0,10
+"156","Mima Mounds","ABP+IND",100,"Alternative 7",NA,"Alternative 9",7,0,10
+"157","Glacial Heritage","ABP+IND",100,"Alternative 7",NA,"Alternative 9",7,0,10
+"158","Scatter Creek","ABP+IND",100,"Alternative 7",NA,"Alternative 9",7,0,10
+"159","Violet Prairie","ABP+IND",100,"Alternative 7",NA,"Alternative 9",7,0,10
+"160","West Rocky","ABP+IND",100,"Alternative 7",NA,"Alternative 9",7,0,10
+"166","Mima Mounds","ADY+IND",100,NA,"Alternative 2","Alternative 9",0,7,10
+"167","Glacial Heritage","ADY+IND",100,NA,"Alternative 2","Alternative 9",0,7,10
+"168","Scatter Creek","ADY+IND",100,NA,"Alternative 2","Alternative 9",0,7,10
+"169","Violet Prairie","ADY+IND",100,NA,"Alternative 2","Alternative 9",0,7,10
+"170","West Rocky","ADY+IND",100,NA,"Alternative 2","Alternative 9",0,7,10
+"171","Mima Mounds","ABP+ADY+IND",100,"Alternative 7","Alternative 2","Alternative 9",3,4,5
+"172","Glacial Heritage","ABP+ADY+IND",100,"Alternative 7","Alternative 2","Alternative 9",3,4,5
+"173","Scatter Creek","ABP+ADY+IND",100,"Alternative 7","Alternative 2","Alternative 9",3,4,5
+"174","Violet Prairie","ABP+ADY+IND",100,"Alternative 7","Alternative 2","Alternative 9",3,4,5
+"175","West Rocky","ABP+ADY+IND",100,"Alternative 7","Alternative 2","Alternative 9",3,4,5
+"186","Mima Mounds","INDonly",150,NA,NA,"Alternative 9",0,0,10
+"187","Glacial Heritage","INDonly",150,NA,NA,"Alternative 9",0,0,10
+"188","Scatter Creek","INDonly",150,NA,NA,"Alternative 9",0,0,10
+"189","Violet Prairie","INDonly",150,NA,NA,"Alternative 9",0,0,10
+"190","West Rocky","INDonly",150,NA,NA,"Alternative 9",0,0,10
+"191","Mima Mounds","ABP+IND",150,"Alternative 7",NA,"Alternative 9",7,0,10
+"192","Glacial Heritage","ABP+IND",150,"Alternative 7",NA,"Alternative 9",7,0,10
+"193","Scatter Creek","ABP+IND",150,"Alternative 7",NA,"Alternative 9",7,0,10
+"194","Violet Prairie","ABP+IND",150,"Alternative 7",NA,"Alternative 9",7,0,10
+"195","West Rocky","ABP+IND",150,"Alternative 7",NA,"Alternative 9",7,0,10
+"201","Mima Mounds","ADY+IND",150,NA,"Alternative 2","Alternative 9",0,7,10
+"202","Glacial Heritage","ADY+IND",150,NA,"Alternative 2","Alternative 9",0,7,10
+"203","Scatter Creek","ADY+IND",150,NA,"Alternative 2","Alternative 9",0,7,10
+"204","Violet Prairie","ADY+IND",150,NA,"Alternative 2","Alternative 9",0,7,10
+"205","West Rocky","ADY+IND",150,NA,"Alternative 2","Alternative 9",0,7,10
+"206","Mima Mounds","ABP+ADY+IND",150,"Alternative 7","Alternative 2","Alternative 9",3,4,5
+"207","Glacial Heritage","ABP+ADY+IND",150,"Alternative 7","Alternative 2","Alternative 9",3,4,5
+"208","Scatter Creek","ABP+ADY+IND",150,"Alternative 7","Alternative 2","Alternative 9",3,4,5
+"209","Violet Prairie","ABP+ADY+IND",150,"Alternative 7","Alternative 2","Alternative 9",3,4,5
+"210","West Rocky","ABP+ADY+IND",150,"Alternative 7","Alternative 2","Alternative 9",3,4,5
+"236","Mima Mounds","ADY+IND",100,NA,"Alternative 3","Alternative 9",0,7,10
+"237","Glacial Heritage","ADY+IND",100,NA,"Alternative 3","Alternative 9",0,7,10
+"238","Scatter Creek","ADY+IND",100,NA,"Alternative 3","Alternative 9",0,7,10
+"239","Violet Prairie","ADY+IND",100,NA,"Alternative 3","Alternative 9",0,7,10
+"240","West Rocky","ADY+IND",100,NA,"Alternative 3","Alternative 9",0,7,10
+"241","Mima Mounds","ABP+ADY+IND",100,"Alternative 7","Alternative 3","Alternative 9",3,4,5
+"242","Glacial Heritage","ABP+ADY+IND",100,"Alternative 7","Alternative 3","Alternative 9",3,4,5
+"243","Scatter Creek","ABP+ADY+IND",100,"Alternative 7","Alternative 3","Alternative 9",3,4,5
+"244","Violet Prairie","ABP+ADY+IND",100,"Alternative 7","Alternative 3","Alternative 9",3,4,5
+"245","West Rocky","ABP+ADY+IND",100,"Alternative 7","Alternative 3","Alternative 9",3,4,5
+"271","Mima Mounds","ADY+IND",150,NA,"Alternative 3","Alternative 9",0,7,10
+"272","Glacial Heritage","ADY+IND",150,NA,"Alternative 3","Alternative 9",0,7,10
+"273","Scatter Creek","ADY+IND",150,NA,"Alternative 3","Alternative 9",0,7,10
+"274","Violet Prairie","ADY+IND",150,NA,"Alternative 3","Alternative 9",0,7,10
+"275","West Rocky","ADY+IND",150,NA,"Alternative 3","Alternative 9",0,7,10
+"276","Mima Mounds","ABP+ADY+IND",150,"Alternative 7","Alternative 3","Alternative 9",3,4,5
+"277","Glacial Heritage","ABP+ADY+IND",150,"Alternative 7","Alternative 3","Alternative 9",3,4,5
+"278","Scatter Creek","ABP+ADY+IND",150,"Alternative 7","Alternative 3","Alternative 9",3,4,5
+"279","Violet Prairie","ABP+ADY+IND",150,"Alternative 7","Alternative 3","Alternative 9",3,4,5
+"280","West Rocky","ABP+ADY+IND",150,"Alternative 7","Alternative 3","Alternative 9",3,4,5
+"281","Mima Mounds","ABPonly",50,"Alternative 7",NA,NA,7,0,0
+"282","Glacial Heritage","ABPonly",50,"Alternative 7",NA,NA,7,0,0
+"283","Scatter Creek","ABPonly",50,"Alternative 7",NA,NA,7,0,0
+"284","Violet Prairie","ABPonly",50,"Alternative 7",NA,NA,7,0,0
+"285","West Rocky","ABPonly",50,"Alternative 7",NA,NA,7,0,0
+"286","Mima Mounds","ADYonly",50,NA,"Alternative 2",NA,0,7,0
+"287","Glacial Heritage","ADYonly",50,NA,"Alternative 2",NA,0,7,0
+"288","Scatter Creek","ADYonly",50,NA,"Alternative 2",NA,0,7,0
+"289","Violet Prairie","ADYonly",50,NA,"Alternative 2",NA,0,7,0
+"290","West Rocky","ADYonly",50,NA,"Alternative 2",NA,0,7,0
+"291","Mima Mounds","INDonly",50,NA,NA,"Alternative 8",0,0,10
+"292","Glacial Heritage","INDonly",50,NA,NA,"Alternative 8",0,0,10
+"293","Scatter Creek","INDonly",50,NA,NA,"Alternative 8",0,0,10
+"294","Violet Prairie","INDonly",50,NA,NA,"Alternative 8",0,0,10
+"295","West Rocky","INDonly",50,NA,NA,"Alternative 8",0,0,10
+"301","Mima Mounds","ADYonly",50,NA,"Alternative 3",NA,0,7,0
+"302","Glacial Heritage","ADYonly",50,NA,"Alternative 3",NA,0,7,0
+"303","Scatter Creek","ADYonly",50,NA,"Alternative 3",NA,0,7,0
+"304","Violet Prairie","ADYonly",50,NA,"Alternative 3",NA,0,7,0
+"305","West Rocky","ADYonly",50,NA,"Alternative 3",NA,0,7,0
+"321","Mima Mounds","INDonly",50,NA,NA,"Alternative 9",0,0,10
+"322","Glacial Heritage","INDonly",50,NA,NA,"Alternative 9",0,0,10
+"323","Scatter Creek","INDonly",50,NA,NA,"Alternative 9",0,0,10
+"324","Violet Prairie","INDonly",50,NA,NA,"Alternative 9",0,0,10
+"325","West Rocky","INDonly",50,NA,NA,"Alternative 9",0,0,10
