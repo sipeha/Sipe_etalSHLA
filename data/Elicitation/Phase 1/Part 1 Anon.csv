@@ -1,0 +1,217 @@
+﻿Round ,Parameter,Site,Min,Best,Max,Conf,Expert Code
+Round 1,Adult Survival,West Rocky,0.43,0.51,0.6,0.8,Expert 1
+Round 1,Adult Survival,Violet Prairie,0.53,0.65,0.75,0.8,Expert 1
+Round 1,Adult Survival,Scatter Creek,0.52,0.63,0.75,0.8,Expert 1
+Round 1,Adult Survival,Glacial Heritage,0.55,0.7,0.75,0.85,Expert 1
+Round 1,Adult Survival,Mima Mounds,0.47,0.55,0.65,0.8,Expert 1
+Round 2,Adult Survival,West Rocky,0.51,0.57,0.7,0.8,Expert 1
+Round 2,Adult Survival,Violet Prairie,0.53,0.65,0.69,0.9,Expert 1
+Round 2,Adult Survival,Scatter Creek,0.53,0.63,0.69,0.9,Expert 1
+Round 2,Adult Survival,Glacial Heritage,0.55,0.7,0.75,0.95,Expert 1
+Round 2,Adult Survival,Mima Mounds,0.51,0.61,0.7,0.8,Expert 1
+Round 1,Juvenile Survival,West Rocky,0.15,0.2,0.26,0.9,Expert 1
+Round 1,Juvenile Survival,Violet Prairie,0.15,0.23,0.27,0.8,Expert 1
+Round 1,Juvenile Survival,Scatter Creek,0.15,0.23,0.27,0.8,Expert 1
+Round 1,Juvenile Survival,Glacial Heritage,0.15,0.22,0.27,0.85,Expert 1
+Round 1,Juvenile Survival,Mima Mounds,0.15,0.22,0.27,0.8,Expert 1
+Round 2,Juvenile Survival,West Rocky,0.18,0.22,0.33,0.9,Expert 1
+Round 2,Juvenile Survival,Violet Prairie,0.18,0.21,0.3,0.95,Expert 1
+Round 2,Juvenile Survival,Scatter Creek,0.18,0.21,0.3,0.95,Expert 1
+Round 2,Juvenile Survival,Glacial Heritage,0.18,0.22,0.33,0.95,Expert 1
+Round 2,Juvenile Survival,Mima Mounds,0.18,0.22,0.33,0.9,Expert 1
+Round 1,Nest Success,West Rocky,0.28,0.47,0.65,90,Expert 1
+Round 1,Nest Success,Violet Prairie,0.35,0.5,0.67,90,Expert 1
+Round 1,Nest Success,Scatter Creek,0.25,0.43,0.6,90,Expert 1
+Round 1,Nest Success,Glacial Heritage,0.35,0.5,0.67,90,Expert 1
+Round 1,Nest Success,Mima Mounds,0.28,0.47,0.65,90,Expert 1
+Round 2,Nest Success,West Rocky,0.28,0.47,0.65,90,Expert 1
+Round 2,Nest Success,Violet Prairie,0.28,0.47,0.65,90,Expert 1
+Round 2,Nest Success,Scatter Creek,0.25,0.43,0.6,90,Expert 1
+Round 2,Nest Success,Glacial Heritage,0.35,0.5,0.67,90,Expert 1
+Round 2,Nest Success,Mima Mounds,0.32,0.485,0.66,90,Expert 1
+Round 1,Nests per pair,West Rocky,1,3,4,99,Expert 1
+Round 1,Nests per pair,Violet Prairie,1,2.5,4,99,Expert 1
+Round 1,Nests per pair,Scatter Creek,1,3.2,4,99,Expert 1
+Round 1,Nests per pair,Glacial Heritage,1,2.5,4,99,Expert 1
+Round 1,Nests per pair,Mima Mounds,1,3,4,99,Expert 1
+Round 2,Nests per pair,West Rocky,1.25,1.95,2.1,90,Expert 1
+Round 2,Nests per pair,Violet Prairie,1.25,1.9,2.1,90,Expert 1
+Round 2,Nests per pair,Scatter Creek,1.25,1.95,2.1,90,Expert 1
+Round 2,Nests per pair,Glacial Heritage,1.25,1.85,2.1,90,Expert 1
+Round 2,Nests per pair,Mima Mounds,1.25,1.85,2.1,90,Expert 1
+Round 1,Fledglings per nest,West Rocky,1,2.8,5,99,Expert 1
+Round 1,Fledglings per nest,Violet Prairie,1,3,5,99,Expert 1
+Round 1,Fledglings per nest,Scatter Creek,1,2.5,5,99,Expert 1
+Round 1,Fledglings per nest,Glacial Heritage,1,3,5,99,Expert 1
+Round 1,Fledglings per nest,Mima Mounds,1,2.8,5,99,Expert 1
+Round 2,Fledglings per nest,West Rocky,2.4,2.8,3.2,95,Expert 1
+Round 2,Fledglings per nest,Violet Prairie,2.5,2.9,3.3,95,Expert 1
+Round 2,Fledglings per nest,Scatter Creek,2.45,2.85,3.25,95,Expert 1
+Round 2,Fledglings per nest,Glacial Heritage,2.5,2.9,3.3,95,Expert 1
+Round 2,Fledglings per nest,Mima Mounds,2.5,2.9,3.3,95,Expert 1
+Round 1,Proportion Suitable,All,0.45,0.66,0.75,0.9,Expert 1
+Round 1,Proportion Overlap,All,1.01,1.07,1.15,0.85,Expert 1
+Round 2,Proportion Suitable,All,0.33,0.6,0.75,0.95,Expert 1
+Round 2,Proportion Overlap,All,1.01,1.15,1.35,0.95,Expert 1
+Round 1,Adult Survival,West Rocky,0.6,0.64,0.72,0.65,Expert 2
+Round 1,Adult Survival,Violet Prairie,0.6,0.67,0.71,0.65,Expert 2
+Round 1,Adult Survival,Scatter Creek,0.57,0.6,0.67,0.6,Expert 2
+Round 1,Adult Survival,Glacial Heritage,0.67,0.73,0.79,0.65,Expert 2
+Round 1,Adult Survival,Mima Mounds,0.66,0.71,0.77,0.65,Expert 2
+Round 2,Adult Survival,West Rocky,0.55,0.6,0.65,0.7,Expert 2
+Round 2,Adult Survival,Violet Prairie,0.6,0.67,0.74,0.7,Expert 2
+Round 2,Adult Survival,Scatter Creek,0.57,0.62,0.68,0.7,Expert 2
+Round 2,Adult Survival,Glacial Heritage,0.67,0.72,0.77,0.75,Expert 2
+Round 2,Adult Survival,Mima Mounds,0.59,0.64,0.69,0.7,Expert 2
+Round 1,Juvenile Survival,West Rocky,0.1,0.17,0.22,0.6,Expert 2
+Round 1,Juvenile Survival,Violet Prairie,0.14,0.18,0.24,0.6,Expert 2
+Round 1,Juvenile Survival,Scatter Creek,0.08,0.15,0.2,0.6,Expert 2
+Round 1,Juvenile Survival,Glacial Heritage,0.18,0.24,0.3,0.6,Expert 2
+Round 1,Juvenile Survival,Mima Mounds,0.18,0.25,0.32,0.6,Expert 2
+Round 2,Juvenile Survival,West Rocky,0.1,0.17,0.22,0.6,Expert 2
+Round 2,Juvenile Survival,Violet Prairie,0.17,0.24,0.28,0.6,Expert 2
+Round 2,Juvenile Survival,Scatter Creek,0.08,0.15,0.2,0.6,Expert 2
+Round 2,Juvenile Survival,Glacial Heritage,0.18,0.24,0.3,0.6,Expert 2
+Round 2,Juvenile Survival,Mima Mounds,0.18,0.25,0.32,0.6,Expert 2
+Round 1,Nest Success,West Rocky,0.2,0.35,0.55,0.5,Expert 2
+Round 1,Nest Success,Violet Prairie,0.25,0.4,0.65,0.5,Expert 2
+Round 1,Nest Success,Scatter Creek,0.25,0.35,0.5,0.5,Expert 2
+Round 1,Nest Success,Glacial Heritage,0.25,0.45,0.65,0.6,Expert 2
+Round 1,Nest Success,Mima Mounds,0.25,0.45,0.65,0.6,Expert 2
+Round 2,Nest Success,West Rocky,0.2,0.35,0.55,0.7,Expert 2
+Round 2,Nest Success,Violet Prairie,0.25,0.4,0.65,0.7,Expert 2
+Round 2,Nest Success,Scatter Creek,0.25,0.35,0.5,0.7,Expert 2
+Round 2,Nest Success,Glacial Heritage,0.25,0.45,0.65,0.85,Expert 2
+Round 2,Nest Success,Mima Mounds,0.25,0.45,0.65,0.85,Expert 2
+Round 1,Nests per pair,West Rocky,1,1.3,2.2,0.75,Expert 2
+Round 1,Nests per pair,Violet Prairie,1,1.6,2.2,0.75,Expert 2
+Round 1,Nests per pair,Scatter Creek,1,1.5,2.3,0.75,Expert 2
+Round 1,Nests per pair,Glacial Heritage,1,1.8,2.5,0.85,Expert 2
+Round 1,Nests per pair,Mima Mounds,1,1.8,2.4,0.8,Expert 2
+Round 2,Nests per pair,West Rocky,1.6,1.8,2.3,0.75,Expert 2
+Round 2,Nests per pair,Violet Prairie,1.6,1.8,2.3,0.75,Expert 2
+Round 2,Nests per pair,Scatter Creek,1.6,1.8,2.3,0.75,Expert 2
+Round 2,Nests per pair,Glacial Heritage,1.8,2,2.2,0.85,Expert 2
+Round 2,Nests per pair,Mima Mounds,1.8,2,2.2,0.8,Expert 2
+Round 1,Fledglings per nest,West Rocky,1,1.6,3.5,0.75,Expert 2
+Round 1,Fledglings per nest,Violet Prairie,1,1.8,3.6,0.75,Expert 2
+Round 1,Fledglings per nest,Scatter Creek,1,1.8,3.5,0.75,Expert 2
+Round 1,Fledglings per nest,Glacial Heritage,1,1.9,3.85,0.85,Expert 2
+Round 1,Fledglings per nest,Mima Mounds,1,1.9,3.85,0.8,Expert 2
+Round 2,Fledglings per nest,West Rocky,2,2.6,3,0.75,Expert 2
+Round 2,Fledglings per nest,Violet Prairie,2.1,2.6,3.1,0.75,Expert 2
+Round 2,Fledglings per nest,Scatter Creek,2.3,2.7,3,0.75,Expert 2
+Round 2,Fledglings per nest,Glacial Heritage,2.6,2.9,3.3,0.85,Expert 2
+Round 2,Fledglings per nest,Mima Mounds,2.5,2.8,3.3,0.8,Expert 2
+Round 1,Proportion Suitable,All,0.4,0.58,0.7,0.8,Expert 2
+Round 1,Proportion Overlap,All,1,1.05,1.7,0.8,Expert 2
+Round 2,Proportion Suitable,All,0.3,0.6,0.7,0.75,Expert 2
+Round 2,Proportion Overlap,All,1,1.1,1.6,0.75,Expert 2
+Round 1,Adult Survival,West Rocky,0.3,0.45,0.6,0.7,Expert 3
+Round 1,Adult Survival,Violet Prairie,0.5,0.6,0.75,0.65,Expert 3
+Round 1,Adult Survival,Scatter Creek,0.35,0.5,0.75,0.65,Expert 3
+Round 1,Adult Survival,Glacial Heritage,0.4,0.65,0.75,0.7,Expert 3
+Round 1,Adult Survival,Mima Mounds,0.35,0.55,0.7,0.65,Expert 3
+Round 2,Adult Survival,West Rocky,0.4,0.57,0.65,0.71,Expert 3
+Round 2,Adult Survival,Violet Prairie,0.52,0.63,0.73,0.68,Expert 3
+Round 2,Adult Survival,Scatter Creek,0.45,0.59,0.68,0.67,Expert 3
+Round 2,Adult Survival,Glacial Heritage,0.58,0.66,0.75,0.7,Expert 3
+Round 2,Adult Survival,Mima Mounds,0.55,0.64,0.73,0.7,Expert 3
+Round 1,Juvenile Survival,West Rocky,0.08,0.13,0.18,0.6,Expert 3
+Round 1,Juvenile Survival,Violet Prairie,0.1,0.19,0.25,0.65,Expert 3
+Round 1,Juvenile Survival,Scatter Creek,0.05,0.1,0.15,0.65,Expert 3
+Round 1,Juvenile Survival,Glacial Heritage,0.12,0.19,0.23,0.65,Expert 3
+Round 1,Juvenile Survival,Mima Mounds,0.1,0.18,0.22,0.65,Expert 3
+Round 2,Juvenile Survival,West Rocky,0.1,0.15,0.2,0.65,Expert 3
+Round 2,Juvenile Survival,Violet Prairie,0.08,0.18,0.22,0.65,Expert 3
+Round 2,Juvenile Survival,Scatter Creek,0.08,0.12,0.16,0.65,Expert 3
+Round 2,Juvenile Survival,Glacial Heritage,0.14,0.2,0.24,0.65,Expert 3
+Round 2,Juvenile Survival,Mima Mounds,0.1,0.18,0.22,0.65,Expert 3
+Round 1,Nest Success,West Rocky,0.25,0.3,0.45,90,Expert 3
+Round 1,Nest Success,Violet Prairie,0.35,0.5,0.65,90,Expert 3
+Round 1,Nest Success,Scatter Creek,0.3,0.45,0.55,90,Expert 3
+Round 1,Nest Success,Glacial Heritage,0.5,0.65,0.75,90,Expert 3
+Round 1,Nest Success,Mima Mounds,0.45,0.55,0.7,90,Expert 3
+Round 2,Nest Success,West Rocky,0.2,0.3,0.5,85,Expert 3
+Round 2,Nest Success,Violet Prairie,0.3,0.5,0.65,80,Expert 3
+Round 2,Nest Success,Scatter Creek,0.25,0.45,0.55,85,Expert 3
+Round 2,Nest Success,Glacial Heritage,0.3,0.6,0.75,90,Expert 3
+Round 2,Nest Success,Mima Mounds,0.3,0.55,0.7,90,Expert 3
+Round 1,Nests per pair,West Rocky,1,1.1,3,90,Expert 3
+Round 1,Nests per pair,Violet Prairie,1,1.4,3,90,Expert 3
+Round 1,Nests per pair,Scatter Creek,1,1.2,3,90,Expert 3
+Round 1,Nests per pair,Glacial Heritage,1,1.8,3,90,Expert 3
+Round 1,Nests per pair,Mima Mounds,1,1.7,3,90,Expert 3
+Round 2,Nests per pair,West Rocky,1.5,1.9,2.35,80,Expert 3
+Round 2,Nests per pair,Violet Prairie,1.55,2.15,2.6,90,Expert 3
+Round 2,Nests per pair,Scatter Creek,1.5,1.8,2.3,80,Expert 3
+Round 2,Nests per pair,Glacial Heritage,1.75,2.3,2.75,85,Expert 3
+Round 2,Nests per pair,Mima Mounds,1.75,2.35,2.75,85,Expert 3
+Round 1,Fledglings per nest,West Rocky,1,1.1,4,90,Expert 3
+Round 1,Fledglings per nest,Violet Prairie,1,1.3,4,90,Expert 3
+Round 1,Fledglings per nest,Scatter Creek,1,1.25,4,90,Expert 3
+Round 1,Fledglings per nest,Glacial Heritage,1,1.7,4,90,Expert 3
+Round 1,Fledglings per nest,Mima Mounds,1,1.5,4,90,Expert 3
+Round 2,Fledglings per nest,West Rocky,1.5,2,2.4,85,Expert 3
+Round 2,Fledglings per nest,Violet Prairie,1.75,2,2.6,85,Expert 3
+Round 2,Fledglings per nest,Scatter Creek,1.5,2,2.4,85,Expert 3
+Round 2,Fledglings per nest,Glacial Heritage,2,2.75,3,90,Expert 3
+Round 2,Fledglings per nest,Mima Mounds,2,2.5,2.8,85,Expert 3
+Round 1,Proportion Suitable,All,0.5,0.65,0.77,0.8,Expert 3
+Round 1,Proportion Overlap,All,1,1.2,1.6,0.85,Expert 3
+Round 2,Proportion Suitable,All,0.35,0.58,0.7,0.75,Expert 3
+Round 2,Proportion Overlap,All,1,1.25,1.65,0.8,Expert 3
+Round 1,Adult Survival,West Rocky,0.45,0.6,0.68,0.75,Expert 4
+Round 1,Adult Survival,Violet Prairie,0.52,0.65,0.75,0.75,Expert 4
+Round 1,Adult Survival,Scatter Creek,0.52,0.65,0.73,0.75,Expert 4
+Round 1,Adult Survival,Glacial Heritage,0.55,0.68,0.78,0.75,Expert 4
+Round 1,Adult Survival,Mima Mounds,0.5,0.65,0.75,0.75,Expert 4
+Round 2,Adult Survival,West Rocky,0.45,0.6,0.68,0.7,Expert 4
+Round 2,Adult Survival,Violet Prairie,0.52,0.65,0.75,0.75,Expert 4
+Round 2,Adult Survival,Scatter Creek,0.52,0.65,0.75,0.75,Expert 4
+Round 2,Adult Survival,Glacial Heritage,0.55,0.67,0.77,0.75,Expert 4
+Round 2,Adult Survival,Mima Mounds,0.5,0.63,0.7,0.7,Expert 4
+Round 1,Juvenile Survival,West Rocky,0.15,0.21,0.3,0.7,Expert 4
+Round 1,Juvenile Survival,Violet Prairie,0.18,0.23,0.35,0.7,Expert 4
+Round 1,Juvenile Survival,Scatter Creek,0.15,0.2,0.3,0.7,Expert 4
+Round 1,Juvenile Survival,Glacial Heritage,0.18,0.23,0.35,0.7,Expert 4
+Round 1,Juvenile Survival,Mima Mounds,0.17,0.21,0.3,0.7,Expert 4
+Round 2,Juvenile Survival,West Rocky,0.15,0.21,0.3,0.7,Expert 4
+Round 2,Juvenile Survival,Violet Prairie,0.18,0.22,0.33,0.7,Expert 4
+Round 2,Juvenile Survival,Scatter Creek,0.15,0.2,0.3,0.7,Expert 4
+Round 2,Juvenile Survival,Glacial Heritage,0.18,0.23,0.35,0.7,Expert 4
+Round 2,Juvenile Survival,Mima Mounds,0.17,0.21,0.3,0.7,Expert 4
+Round 1,Nest Success,West Rocky,0.15,0.27,0.55,60,Expert 4
+Round 1,Nest Success,Violet Prairie,0.2,0.3,0.57,75,Expert 4
+Round 1,Nest Success,Scatter Creek,0.15,0.3,0.55,65,Expert 4
+Round 1,Nest Success,Glacial Heritage,0.2,0.33,0.57,75,Expert 4
+Round 1,Nest Success,Mima Mounds,0.15,0.27,0.5,60,Expert 4
+Round 2,Nest Success,West Rocky,0.18,0.27,0.5,75,Expert 4
+Round 2,Nest Success,Violet Prairie,0.2,0.32,0.55,80,Expert 4
+Round 2,Nest Success,Scatter Creek,0.15,0.3,0.52,75,Expert 4
+Round 2,Nest Success,Glacial Heritage,0.2,0.33,0.55,80,Expert 4
+Round 2,Nest Success,Mima Mounds,0.18,0.27,0.5,75,Expert 4
+Round 1,Nests per pair,West Rocky,2,2.2,2.5,75,Expert 4
+Round 1,Nests per pair,Violet Prairie,2.2,2.5,2.75,80,Expert 4
+Round 1,Nests per pair,Scatter Creek,2.1,2.4,2.6,75,Expert 4
+Round 1,Nests per pair,Glacial Heritage,2.2,2.5,2.75,80,Expert 4
+Round 1,Nests per pair,Mima Mounds,2.1,2.2,2.5,75,Expert 4
+Round 2,Nests per pair,West Rocky,1.5,2,2.3,80,Expert 4
+Round 2,Nests per pair,Violet Prairie,1.7,2.3,2.55,80,Expert 4
+Round 2,Nests per pair,Scatter Creek,1.7,2.2,2.4,80,Expert 4
+Round 2,Nests per pair,Glacial Heritage,1.8,2.3,2.6,80,Expert 4
+Round 2,Nests per pair,Mima Mounds,1.8,2.1,2.5,80,Expert 4
+Round 1,Fledglings per nest,West Rocky,1.75,2.3,2.75,75,Expert 4
+Round 1,Fledglings per nest,Violet Prairie,2.1,2.6,3,80,Expert 4
+Round 1,Fledglings per nest,Scatter Creek,2,2.4,2.8,80,Expert 4
+Round 1,Fledglings per nest,Glacial Heritage,2.2,2.75,3,80,Expert 4
+Round 1,Fledglings per nest,Mima Mounds,2.1,2.5,2.8,75,Expert 4
+Round 2,Fledglings per nest,West Rocky,1.65,2.3,2.85,75,Expert 4
+Round 2,Fledglings per nest,Violet Prairie,2,2.6,3.1,80,Expert 4
+Round 2,Fledglings per nest,Scatter Creek,1.8,2.4,2.9,80,Expert 4
+Round 2,Fledglings per nest,Glacial Heritage,2.1,2.8,3.1,80,Expert 4
+Round 2,Fledglings per nest,Mima Mounds,2,2.5,2.9,75,Expert 4
+Round 1,Proportion Suitable,All,0.4,0.6,0.75,0.75,Expert 4
+Round 1,Proportion Overlap,All,1.01,1.05,1.25,0.75,Expert 4
+Round 2,Proportion Suitable,All,0.35,0.55,0.7,0.75,Expert 4
+Round 2,Proportion Overlap,All,1.025,1.1,1.25,0.75,Expert 4
