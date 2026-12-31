@@ -3,7 +3,6 @@ library(here); library(dplyr)
 source(here("scripts/Elicitation/Functions for Format.R"))
 
 #load in alternative release data
-#TODO:
 RelData<-read.csv(here("data/Elicitation/Phase 2/Round 2.csv"))
 #load in release site params data
 Params<-read.csv("data/Elicitation/Phase 1/Part 1.csv")
